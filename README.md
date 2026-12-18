@@ -109,6 +109,7 @@ Versandkosten*). Reiter und Unterreiter stehen in der Adresse, Lesezeichen funkt
 |---|---|
 | Übersicht | Status auf einen Blick: Tarife importiert?, Energiezuschläge aktuell?, Warnungen der Preisprüfung, aktive `nova_versandkosten_…`-Versandarten je Verkaufskanal, geplante Aufgaben (Status, letzter/nächster Lauf), kommende Tourtermine – mit Links zum passenden Reiter |
 | Preise | Festpreise, Aufschlag Ausland, Sperrgut weitergeben, Warenwertgrenzen, Höchstgewicht, MwSt., Heimatland |
+- **Aufschlag Ausland je weitere Position**: zusätzlich einmal je Sendung für jede Position ab der zweiten (z. B. Verpackungskosten des Lieferanten je Position), 0 = aus
 | Zuschläge & Energie | aktuelle Energiezuschläge (Knopf *Jetzt abrufen*), Peak/Peak-in-Peak, Energiezuschlag automatisch/manuell |
 | Länder & Lieferzeit | freigeschaltete Länder, versandkostenfrei, DPD außerhalb der EU, Zustelldatum |
 | Artikeldaten | Eigenschaft und Wertnamen der Einordnung, Standardmaße/-gewicht |

@@ -137,6 +137,7 @@ class Settings implements ResetInterface
                 'dhl' => $this->float('priceDhl', $salesChannelId),
             ],
             foreignSurcharge: $this->float('foreignSurcharge', $salesChannelId, 0.0) ?? 0.0,
+            foreignPositionSurcharge: $this->float('foreignPositionSurcharge', $salesChannelId, 0.0) ?? 0.0,
             passOversize: $this->bool('passOversize', $salesChannelId, true),
             maxPackageKg: $this->float('maxPackageKg', $salesChannelId, 25.0) ?? 25.0,
             goodsValueLimits: array_filter([

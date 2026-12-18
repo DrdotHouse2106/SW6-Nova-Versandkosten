@@ -125,6 +125,7 @@ final class CaseRunner
             vatPercent: (float) ($c['vatPercent'] ?? 19),
             fixedPrices: \is_array($c['fixedPrices'] ?? null) ? $c['fixedPrices'] : $defaults->fixedPrices,
             foreignSurcharge: (float) ($c['foreignSurcharge'] ?? 5),
+            foreignPositionSurcharge: (float) ($c['foreignPositionSurcharge'] ?? 0),
             passOversize: (bool) ($c['passOversize'] ?? true),
             maxPackageKg: (float) ($c['maxPackageKg'] ?? 25),
             goodsValueLimits: \is_array($c['goodsValueLimits'] ?? null) ? $c['goodsValueLimits'] : $defaults->goodsValueLimits,

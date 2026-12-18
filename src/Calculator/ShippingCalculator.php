@@ -70,6 +70,10 @@ final class ShippingCalculator
                 continue;
             }
             $options[$key] = $this->parcelOption($key, $packaging, $destination, $rules, $tariffs, $now, $goodsValue, $domestic, $isEu, $free);
+            // Ausland: Zuschlag je weitere Warenkorb-Position (z. B. Verpackungskosten des Lieferanten), einmal je Sendung
+            if (!$domestic && !$free && $options[$key]->available && \count($items) > 1) {
+                $options[$key]->saleCents += Money::eurosToCents($rules->foreignPositionSurcharge) * (\count($items) - 1);
+            }
         }
 
         // Spedition: Speditionsware im Warenkorb oder kein Paketdienst passt (Abschnitt 2/3)

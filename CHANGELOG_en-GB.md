@@ -1,3 +1,6 @@
+# 1.8.0
+- New: **surcharge abroad per additional cart position** (default 0 = off), once per shipment for every position from the second one, on top of the per-parcel surcharge abroad
+
 # 1.7.1
 - Fixed: with “shipping VAT by destination country (OSS)” the shipping method list still showed the price with the domestic VAT rate, while the cart charged the correct amount. List and cart now share the same conversion; net-price customers see the net price in the list as in the cart
 

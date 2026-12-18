@@ -108,6 +108,15 @@
             <defaultValue>5.00</defaultValue>
         </input-field>
 
+        <input-field type="float">
+            <name>foreignPositionSurcharge</name>
+            <label>Surcharge abroad per additional cart position (€)</label>
+            <label lang="de-DE">Aufschlag Ausland je weitere Position (€)</label>
+            <helpText>Once per shipment for every cart position from the second one, e.g. packing costs charged by the supplier. 0 = off.</helpText>
+            <helpText lang="de-DE">Einmal je Sendung für jede Warenkorb-Position ab der zweiten, z. B. Verpackungskosten des Lieferanten (isoproQ: 2 € ab der 2. Position). 0 = aus.</helpText>
+            <defaultValue>0</defaultValue>
+        </input-field>
+
         <input-field type="bool">
             <name>passOversize</name>
             <label>Pass on bulky/oversize surcharges</label>

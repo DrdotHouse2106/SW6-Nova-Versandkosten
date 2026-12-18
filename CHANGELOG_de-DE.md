@@ -1,3 +1,6 @@
+# 1.8.0
+- Neu: **Aufschlag Ausland je weitere Position** (Karte mit „Aufschlag Ausland“, Standard 0 = aus). Einmal je Sendung für jede Warenkorb-Position ab der zweiten, zusätzlich zum Aufschlag je Paket – z. B. Verpackungskosten, die ein Lieferant je Position berechnet. Gilt nur im Ausland, nicht bei versandkostenfreien Sendungen
+
 # 1.7.1
 - Behoben: In der Auswahl der Versandarten stand bei „Versand-MwSt. nach Lieferland (OSS)“ noch der Preis mit dem deutschen Steuersatz (z. B. Österreich DPD 20,06 €), berechnet wurde aber richtig 20,23 €. Anzeige und Warenkorb nutzen jetzt dieselbe Umrechnung; Kunden mit Nettopreisen sehen in der Auswahl den Nettopreis wie im Warenkorb
 

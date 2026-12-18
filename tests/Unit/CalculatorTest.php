@@ -267,4 +267,21 @@ final class CalculatorTest extends TestCase
         self::assertSame(10.0, $byLabel['DPD 20 kg']['fixedMaxKg']);
         self::assertSame($byLabel['DPD 20 kg']['purchaseNet'], round($byLabel['DPD 20 kg']['saleNet'], 2));
     }
+
+    public function testForeignPositionSurchargeFromSecondPosition(): void
+    {
+        $one = [new Item('a', 'Teil A', 2.0, 30, 20, 10)];
+        $three = [new Item('a', 'Teil A', 2.0, 30, 20, 10), new Item('b', 'Teil B', 0.1, 10, 10, 5), new Item('c', 'Teil C', 0.1, 10, 10, 5)];
+        $rules = new ChannelRules(foreignPositionSurcharge: 2.0);
+
+        // eine Position: kein Zuschlag
+        self::assertSame($this->calc($one, 'AT')->option('dpd')?->saleCents, $this->calc($one, 'AT', $rules)->option('dpd')?->saleCents);
+        // drei Positionen: 2 × 2 € zusätzlich, einmal je Sendung
+        self::assertSame(
+            $this->calc($three, 'AT')->option('dpd')?->saleCents + 400,
+            $this->calc($three, 'AT', $rules)->option('dpd')?->saleCents,
+        );
+        // Inland: kein Zuschlag
+        self::assertSame($this->calc($three, 'DE')->option('dpd')?->saleCents, $this->calc($three, 'DE', $rules)->option('dpd')?->saleCents);
+    }
 }

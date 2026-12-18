@@ -29,6 +29,7 @@ final class ChannelRules
         public readonly float $vatPercent = 19.0,
         public readonly array $fixedPrices = ['warenpost' => 5.00, 'kleinpaket' => 7.50, 'dpd' => 7.50, 'dhl' => 10.50],
         public readonly float $foreignSurcharge = 5.00,
+        public readonly float $foreignPositionSurcharge = 0.0,
         public readonly bool $passOversize = true,
         public readonly float $maxPackageKg = 25.0,
         public readonly array $goodsValueLimits = ['warenpost' => 30.0, 'kleinpaket' => 50.0],
