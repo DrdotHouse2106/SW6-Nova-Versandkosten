@@ -284,4 +284,12 @@ final class CalculatorTest extends TestCase
         // Inland: kein Zuschlag
         self::assertSame($this->calc($three, 'DE')->option('dpd')?->saleCents, $this->calc($three, 'DE', $rules)->option('dpd')?->saleCents);
     }
+
+    public function testHomeCountryAlwaysAllowed(): void
+    {
+        $rules = new ChannelRules(allowedCountries: ['AT', 'CH']);
+        self::assertTrue($rules->isCountryAllowed('DE'));
+        self::assertFalse($rules->isCountryAllowed('RU'));
+        self::assertTrue($this->calc([new Item('a', 'Teil', 2.0, 30, 20, 10)], 'DE', $rules)->option('dpd')?->available);
+    }
 }

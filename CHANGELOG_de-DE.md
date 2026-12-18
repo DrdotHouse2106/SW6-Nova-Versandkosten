@@ -1,3 +1,6 @@
+# 1.8.1
+- Das Heimatland ist immer freigeschaltet, auch wenn es in „Freigeschaltete Länder“ fehlt. Vorher sperrte eine Liste ohne DE den kompletten Inlandsversand (nur noch Abholung)
+
 # 1.8.0
 - Neu: **Aufschlag Ausland je weitere Position** (Karte mit „Aufschlag Ausland“, Standard 0 = aus). Einmal je Sendung für jede Warenkorb-Position ab der zweiten, zusätzlich zum Aufschlag je Paket – z. B. Verpackungskosten, die ein Lieferant je Position berechnet. Gilt nur im Ausland, nicht bei versandkostenfreien Sendungen
 

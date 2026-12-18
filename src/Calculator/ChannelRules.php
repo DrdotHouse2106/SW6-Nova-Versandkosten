@@ -133,7 +133,8 @@ final class ChannelRules
 
     public function isCountryAllowed(string $country): bool
     {
-        return $this->allowedCountries === [] || \in_array($country, $this->allowedCountries, true);
+        // Heimatland immer erlaubt – eine Länderliste ohne das eigene Land sperrt sonst den Inlandsversand
+        return $this->allowedCountries === [] || $country === strtoupper($this->homeCountry) || \in_array($country, $this->allowedCountries, true);
     }
 
     /** @return array{0: float, 1: float, 2: float} */

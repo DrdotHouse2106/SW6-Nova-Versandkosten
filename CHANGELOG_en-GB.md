@@ -1,3 +1,6 @@
+# 1.8.1
+- The home country is always allowed, even if missing from "Allowed countries" (a list without it blocked all domestic shipping)
+
 # 1.8.0
 - New: **surcharge abroad per additional cart position** (default 0 = off), once per shipment for every position from the second one, on top of the per-parcel surcharge abroad
 
